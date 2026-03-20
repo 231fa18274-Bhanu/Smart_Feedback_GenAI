@@ -1,0 +1,1201 @@
+student_id,course,faculty,rating,feedback
+2001,Artificial Intelligence,Dr Sita,1,Teaching pace is too fast
+2002,Deep Learning,Dr Arjun,1,Concepts are difficult to follow
+2003,Database Systems,Dr Sneha,3,Teaching is fine but practical sessions could increase
+2004,Software Engineering,Dr Pooja,3,Teaching is fine but practical sessions could increase
+2005,Artificial Intelligence,Dr Sita,1,More examples are required for better understanding
+2006,Machine Learning,Dr Arjun,1,Teaching pace is too fast
+2007,Computer Networks,Dr Varun,5,Engaging lectures and good course structure
+2008,Computer Networks,Dr Reddy,1,Need more practical sessions
+2009,Big Data Analytics,Dr Kiran,4,Very interesting course with practical examples
+2010,Software Engineering,Dr Rahul,4,Excellent teaching and clear explanations
+2011,Operating Systems,Dr Divya,4,Very interesting course with practical examples
+2012,Big Data Analytics,Dr Lokesh,2,Concepts are difficult to follow
+2013,Cyber Security,Dr Bhaskar,5,Very interesting course with practical examples
+2014,Deep Learning,Dr Meena,3,Examples could be clearer in some topics
+2015,Data Structures,Dr Naresh,2,Need more practical sessions
+2016,Deep Learning,Dr Meena,5,Engaging lectures and good course structure
+2017,Machine Learning,Dr Ravi,5,Excellent teaching and clear explanations
+2018,Big Data Analytics,Dr Priya,5,Faculty explains topics clearly with real world examples
+2019,Data Structures,Dr Kavya,1,Concepts are difficult to follow
+2020,Computer Networks,Dr Manoj,2,More examples are required for better understanding
+2021,Data Structures,Dr Naresh,5,Engaging lectures and good course structure
+2022,Artificial Intelligence,Dr Sita,2,Need more practical sessions
+2023,Deep Learning,Dr Arjun,5,Labs are very useful for understanding concepts
+2024,Cyber Security,Dr Nidhi,4,Labs are very useful for understanding concepts
+2025,Cloud Computing,Dr Rohit,5,Very interesting course with practical examples
+2026,Cyber Security,Dr Bhaskar,2,Assignments are difficult to understand
+2027,Computer Networks,Dr Reddy,5,Excellent teaching and clear explanations
+2028,Computer Networks,Dr Varun,2,Need more practical sessions
+2029,Artificial Intelligence,Dr Priya,4,Faculty explains topics clearly with real world examples
+2030,Machine Learning,Dr Meena,3,Assignments are moderate difficulty
+2031,Cloud Computing,Dr Rohit,5,Labs are very useful for understanding concepts
+2032,Deep Learning,Dr Arjun,3,Assignments are moderate difficulty
+2033,Deep Learning,Dr Meena,4,Excellent teaching and clear explanations
+2034,Cloud Computing,Dr Rohit,1,Concepts are difficult to follow
+2035,Machine Learning,Dr Arjun,2,Teaching pace is too fast
+2036,Cloud Computing,Dr Rohit,4,Labs are very useful for understanding concepts
+2037,Database Systems,Dr Sneha,3,Examples could be clearer in some topics
+2038,Big Data Analytics,Dr Kiran,2,Assignments are difficult to understand
+2039,Computer Graphics,Dr Ananya,5,Very interesting course with practical examples
+2040,Database Systems,Dr Ramesh,2,Concepts are difficult to follow
+2041,Artificial Intelligence,Dr Sita,4,Very interesting course with practical examples
+2042,Machine Learning,Dr Meena,3,Examples could be clearer in some topics
+2043,Data Structures,Dr Kavya,1,Assignments are difficult to understand
+2044,Cyber Security,Dr Nidhi,4,Labs are very useful for understanding concepts
+2045,Data Structures,Dr Kumar,5,Labs are very useful for understanding concepts
+2046,Computer Graphics,Dr Varun,5,Very interesting course with practical examples
+2047,Artificial Intelligence,Dr Rakesh,3,Teaching is fine but practical sessions could increase
+2048,Software Engineering,Dr Kavya,1,Teaching pace is too fast
+2049,Computer Networks,Dr Reddy,5,Labs are very useful for understanding concepts
+2050,Database Systems,Dr Ramesh,5,Excellent teaching and clear explanations
+2051,Big Data Analytics,Dr Kiran,5,Excellent teaching and clear explanations
+2052,Data Structures,Dr Kavya,3,Assignments are moderate difficulty
+2053,Machine Learning,Dr Ravi,5,Engaging lectures and good course structure
+2054,Cloud Computing,Dr Shalini,5,Faculty explains topics clearly with real world examples
+2055,Artificial Intelligence,Dr Sita,2,More examples are required for better understanding
+2056,Cloud Computing,Dr Karthik,2,More examples are required for better understanding
+2057,Data Structures,Dr Kumar,2,Need more practical sessions
+2058,Cyber Security,Dr Bhaskar,3,Teaching is fine but practical sessions could increase
+2059,Software Engineering,Dr Kavya,2,Concepts are difficult to follow
+2060,Computer Graphics,Dr Ananya,1,Teaching pace is too fast
+2061,Database Systems,Dr Anil,5,Faculty explains topics clearly with real world examples
+2062,Software Engineering,Dr Pooja,5,Excellent teaching and clear explanations
+2063,Big Data Analytics,Dr Lokesh,3,Course content is good but labs need improvement
+2064,Data Structures,Dr Kavya,5,Excellent teaching and clear explanations
+2065,Software Engineering,Dr Kavya,4,Labs are very useful for understanding concepts
+2066,Big Data Analytics,Dr Priya,3,Course is good but needs more examples
+2067,Deep Learning,Dr Arjun,5,Faculty explains topics clearly with real world examples
+2068,Cloud Computing,Dr Karthik,5,Labs are very useful for understanding concepts
+2069,Computer Graphics,Dr Ananya,4,Labs are very useful for understanding concepts
+2070,Computer Networks,Dr Reddy,4,Engaging lectures and good course structure
+2071,Cloud Computing,Dr Karthik,2,Assignments are difficult to understand
+2072,Cyber Security,Dr Bhaskar,3,Assignments are moderate difficulty
+2073,Software Engineering,Dr Pooja,3,Assignments are moderate difficulty
+2074,Computer Graphics,Dr Varun,1,Teaching pace is too fast
+2075,Software Engineering,Dr Kavya,1,Assignments are difficult to understand
+2076,Cloud Computing,Dr Karthik,1,More examples are required for better understanding
+2077,Cyber Security,Dr Aditya,3,Course content is good but labs need improvement
+2078,Operating Systems,Dr Naresh,2,Concepts are difficult to follow
+2079,Artificial Intelligence,Dr Priya,4,Excellent teaching and clear explanations
+2080,Deep Learning,Dr Tejas,5,Excellent teaching and clear explanations
+2081,Cloud Computing,Dr Karthik,3,Course content is good but labs need improvement
+2082,Software Engineering,Dr Rahul,4,Engaging lectures and good course structure
+2083,Big Data Analytics,Dr Priya,1,Teaching pace is too fast
+2084,Database Systems,Dr Ramesh,4,Very interesting course with practical examples
+2085,Software Engineering,Dr Rahul,2,Concepts are difficult to follow
+2086,Machine Learning,Dr Meena,2,Assignments are difficult to understand
+2087,Cyber Security,Dr Bhaskar,5,Faculty explains topics clearly with real world examples
+2088,Computer Networks,Dr Reddy,2,Concepts are difficult to follow
+2089,Operating Systems,Dr Naresh,3,Course content is good but labs need improvement
+2090,Data Structures,Dr Kavya,3,Assignments are moderate difficulty
+2091,Software Engineering,Dr Rahul,1,Assignments are difficult to understand
+2092,Big Data Analytics,Dr Lokesh,1,Teaching pace is too fast
+2093,Database Systems,Dr Sneha,4,Labs are very useful for understanding concepts
+2094,Database Systems,Dr Sneha,3,Course is good but needs more examples
+2095,Big Data Analytics,Dr Lokesh,4,Very interesting course with practical examples
+2096,Computer Networks,Dr Varun,3,Course content is good but labs need improvement
+2097,Software Engineering,Dr Rahul,4,Very interesting course with practical examples
+2098,Deep Learning,Dr Tejas,4,Faculty explains topics clearly with real world examples
+2099,Operating Systems,Dr Naresh,5,Labs are very useful for understanding concepts
+2100,Artificial Intelligence,Dr Rakesh,1,Need more practical sessions
+2101,Data Structures,Dr Kumar,2,Teaching pace is too fast
+2102,Machine Learning,Dr Meena,4,Excellent teaching and clear explanations
+2103,Cloud Computing,Dr Karthik,3,Assignments are moderate difficulty
+2104,Artificial Intelligence,Dr Rakesh,1,Assignments are difficult to understand
+2105,Cyber Security,Dr Bhaskar,2,Need more practical sessions
+2106,Artificial Intelligence,Dr Priya,3,Course is good but needs more examples
+2107,Deep Learning,Dr Meena,3,Teaching is fine but practical sessions could increase
+2108,Machine Learning,Dr Ravi,3,Course is good but needs more examples
+2109,Operating Systems,Dr Divya,4,Faculty explains topics clearly with real world examples
+2110,Software Engineering,Dr Pooja,4,Labs are very useful for understanding concepts
+2111,Artificial Intelligence,Dr Sita,2,Teaching pace is too fast
+2112,Artificial Intelligence,Dr Priya,5,Labs are very useful for understanding concepts
+2113,Deep Learning,Dr Arjun,2,More examples are required for better understanding
+2114,Software Engineering,Dr Rahul,3,Course content is good but labs need improvement
+2115,Operating Systems,Dr Naresh,5,Labs are very useful for understanding concepts
+2116,Cloud Computing,Dr Shalini,3,Assignments are moderate difficulty
+2117,Operating Systems,Dr Naresh,2,Need more practical sessions
+2118,Artificial Intelligence,Dr Rakesh,2,Teaching pace is too fast
+2119,Data Structures,Dr Kavya,4,Excellent teaching and clear explanations
+2120,Data Structures,Dr Naresh,2,More examples are required for better understanding
+2121,Computer Graphics,Dr Varun,4,Faculty explains topics clearly with real world examples
+2122,Artificial Intelligence,Dr Priya,3,Assignments are moderate difficulty
+2123,Software Engineering,Dr Rahul,3,Examples could be clearer in some topics
+2124,Artificial Intelligence,Dr Sita,5,Labs are very useful for understanding concepts
+2125,Cyber Security,Dr Bhaskar,4,Labs are very useful for understanding concepts
+2126,Big Data Analytics,Dr Priya,2,Teaching pace is too fast
+2127,Computer Networks,Dr Reddy,1,Concepts are difficult to follow
+2128,Database Systems,Dr Ramesh,4,Faculty explains topics clearly with real world examples
+2129,Cloud Computing,Dr Karthik,1,Assignments are difficult to understand
+2130,Database Systems,Dr Ramesh,1,More examples are required for better understanding
+2131,Deep Learning,Dr Arjun,3,Teaching is fine but practical sessions could increase
+2132,Software Engineering,Dr Rahul,1,Teaching pace is too fast
+2133,Database Systems,Dr Sneha,5,Labs are very useful for understanding concepts
+2134,Cloud Computing,Dr Rohit,4,Faculty explains topics clearly with real world examples
+2135,Computer Networks,Dr Reddy,4,Very interesting course with practical examples
+2136,Data Structures,Dr Kumar,4,Engaging lectures and good course structure
+2137,Computer Graphics,Dr Varun,4,Very interesting course with practical examples
+2138,Big Data Analytics,Dr Lokesh,4,Faculty explains topics clearly with real world examples
+2139,Database Systems,Dr Ramesh,3,Course content is good but labs need improvement
+2140,Deep Learning,Dr Tejas,2,More examples are required for better understanding
+2141,Deep Learning,Dr Tejas,3,Teaching is fine but practical sessions could increase
+2142,Computer Networks,Dr Reddy,2,Concepts are difficult to follow
+2143,Cyber Security,Dr Nidhi,1,More examples are required for better understanding
+2144,Computer Networks,Dr Manoj,1,Teaching pace is too fast
+2145,Data Structures,Dr Naresh,2,Assignments are difficult to understand
+2146,Database Systems,Dr Ramesh,2,Need more practical sessions
+2147,Computer Graphics,Dr Varun,3,Teaching is fine but practical sessions could increase
+2148,Database Systems,Dr Sneha,3,Teaching is fine but practical sessions could increase
+2149,Cloud Computing,Dr Karthik,1,Assignments are difficult to understand
+2150,Software Engineering,Dr Kavya,3,Course is good but needs more examples
+2151,Software Engineering,Dr Kavya,3,Course content is good but labs need improvement
+2152,Artificial Intelligence,Dr Priya,3,Teaching is fine but practical sessions could increase
+2153,Deep Learning,Dr Meena,2,More examples are required for better understanding
+2154,Operating Systems,Dr Divya,2,Teaching pace is too fast
+2155,Computer Graphics,Dr Ananya,2,Need more practical sessions
+2156,Cloud Computing,Dr Shalini,4,Very interesting course with practical examples
+2157,Data Structures,Dr Kavya,5,Very interesting course with practical examples
+2158,Cloud Computing,Dr Karthik,1,More examples are required for better understanding
+2159,Machine Learning,Dr Arjun,5,Very interesting course with practical examples
+2160,Computer Graphics,Dr Ananya,5,Excellent teaching and clear explanations
+2161,Big Data Analytics,Dr Lokesh,5,Excellent teaching and clear explanations
+2162,Operating Systems,Dr Akash,4,Excellent teaching and clear explanations
+2163,Computer Graphics,Dr Varun,5,Excellent teaching and clear explanations
+2164,Computer Graphics,Dr Ananya,5,Labs are very useful for understanding concepts
+2165,Software Engineering,Dr Kavya,2,Teaching pace is too fast
+2166,Data Structures,Dr Naresh,4,Very interesting course with practical examples
+2167,Software Engineering,Dr Rahul,5,Faculty explains topics clearly with real world examples
+2168,Software Engineering,Dr Pooja,3,Teaching is fine but practical sessions could increase
+2169,Cloud Computing,Dr Shalini,5,Labs are very useful for understanding concepts
+2170,Software Engineering,Dr Rahul,3,Assignments are moderate difficulty
+2171,Computer Graphics,Dr Ananya,4,Engaging lectures and good course structure
+2172,Computer Graphics,Dr Varun,5,Engaging lectures and good course structure
+2173,Software Engineering,Dr Rahul,3,Examples could be clearer in some topics
+2174,Cloud Computing,Dr Rohit,5,Very interesting course with practical examples
+2175,Deep Learning,Dr Meena,5,Very interesting course with practical examples
+2176,Cloud Computing,Dr Karthik,2,Teaching pace is too fast
+2177,Data Structures,Dr Kumar,2,Assignments are difficult to understand
+2178,Machine Learning,Dr Meena,4,Engaging lectures and good course structure
+2179,Computer Networks,Dr Varun,2,Concepts are difficult to follow
+2180,Artificial Intelligence,Dr Priya,4,Engaging lectures and good course structure
+2181,Artificial Intelligence,Dr Sita,1,Need more practical sessions
+2182,Software Engineering,Dr Pooja,2,Concepts are difficult to follow
+2183,Deep Learning,Dr Arjun,5,Faculty explains topics clearly with real world examples
+2184,Machine Learning,Dr Arjun,2,Concepts are difficult to follow
+2185,Computer Graphics,Dr Ananya,4,Faculty explains topics clearly with real world examples
+2186,Computer Networks,Dr Reddy,1,Concepts are difficult to follow
+2187,Computer Networks,Dr Reddy,2,Concepts are difficult to follow
+2188,Cyber Security,Dr Aditya,2,Teaching pace is too fast
+2189,Cloud Computing,Dr Rohit,2,Concepts are difficult to follow
+2190,Data Structures,Dr Kumar,3,Course content is good but labs need improvement
+2191,Computer Graphics,Dr Ananya,4,Very interesting course with practical examples
+2192,Computer Networks,Dr Varun,2,Need more practical sessions
+2193,Software Engineering,Dr Kavya,4,Engaging lectures and good course structure
+2194,Software Engineering,Dr Kavya,1,Need more practical sessions
+2195,Database Systems,Dr Anil,5,Labs are very useful for understanding concepts
+2196,Artificial Intelligence,Dr Rakesh,3,Assignments are moderate difficulty
+2197,Artificial Intelligence,Dr Sita,5,Labs are very useful for understanding concepts
+2198,Cloud Computing,Dr Shalini,4,Very interesting course with practical examples
+2199,Computer Graphics,Dr Ananya,5,Faculty explains topics clearly with real world examples
+2200,Software Engineering,Dr Kavya,3,Teaching is fine but practical sessions could increase
+2201,Data Structures,Dr Kumar,2,Concepts are difficult to follow
+2202,Cyber Security,Dr Bhaskar,4,Engaging lectures and good course structure
+2203,Deep Learning,Dr Meena,5,Engaging lectures and good course structure
+2204,Computer Graphics,Dr Varun,3,Course content is good but labs need improvement
+2205,Database Systems,Dr Sneha,5,Faculty explains topics clearly with real world examples
+2206,Cyber Security,Dr Bhaskar,3,Examples could be clearer in some topics
+2207,Artificial Intelligence,Dr Priya,2,Assignments are difficult to understand
+2208,Software Engineering,Dr Kavya,3,Examples could be clearer in some topics
+2209,Machine Learning,Dr Arjun,3,Examples could be clearer in some topics
+2210,Computer Graphics,Dr Ananya,3,Course content is good but labs need improvement
+2211,Machine Learning,Dr Arjun,3,Course is good but needs more examples
+2212,Cyber Security,Dr Aditya,4,Very interesting course with practical examples
+2213,Software Engineering,Dr Kavya,4,Excellent teaching and clear explanations
+2214,Artificial Intelligence,Dr Priya,4,Engaging lectures and good course structure
+2215,Artificial Intelligence,Dr Priya,3,Teaching is fine but practical sessions could increase
+2216,Computer Networks,Dr Reddy,1,More examples are required for better understanding
+2217,Cyber Security,Dr Bhaskar,5,Excellent teaching and clear explanations
+2218,Cloud Computing,Dr Rohit,4,Excellent teaching and clear explanations
+2219,Software Engineering,Dr Kavya,4,Very interesting course with practical examples
+2220,Database Systems,Dr Anil,5,Excellent teaching and clear explanations
+2221,Big Data Analytics,Dr Kiran,1,Assignments are difficult to understand
+2222,Cloud Computing,Dr Shalini,4,Excellent teaching and clear explanations
+2223,Computer Graphics,Dr Neha,1,Concepts are difficult to follow
+2224,Cloud Computing,Dr Karthik,1,Assignments are difficult to understand
+2225,Cloud Computing,Dr Rohit,2,Concepts are difficult to follow
+2226,Computer Networks,Dr Varun,3,Course is good but needs more examples
+2227,Database Systems,Dr Anil,1,Need more practical sessions
+2228,Artificial Intelligence,Dr Sita,3,Course is good but needs more examples
+2229,Computer Graphics,Dr Varun,1,Need more practical sessions
+2230,Big Data Analytics,Dr Priya,1,Concepts are difficult to follow
+2231,Deep Learning,Dr Tejas,3,Assignments are moderate difficulty
+2232,Operating Systems,Dr Akash,1,Assignments are difficult to understand
+2233,Artificial Intelligence,Dr Rakesh,2,More examples are required for better understanding
+2234,Data Structures,Dr Naresh,1,Concepts are difficult to follow
+2235,Data Structures,Dr Kavya,4,Very interesting course with practical examples
+2236,Operating Systems,Dr Naresh,1,Assignments are difficult to understand
+2237,Cloud Computing,Dr Rohit,4,Labs are very useful for understanding concepts
+2238,Computer Networks,Dr Reddy,2,More examples are required for better understanding
+2239,Deep Learning,Dr Meena,4,Labs are very useful for understanding concepts
+2240,Database Systems,Dr Anil,5,Faculty explains topics clearly with real world examples
+2241,Software Engineering,Dr Pooja,2,More examples are required for better understanding
+2242,Deep Learning,Dr Meena,2,Teaching pace is too fast
+2243,Deep Learning,Dr Meena,4,Engaging lectures and good course structure
+2244,Software Engineering,Dr Pooja,2,Teaching pace is too fast
+2245,Database Systems,Dr Ramesh,3,Assignments are moderate difficulty
+2246,Database Systems,Dr Anil,4,Faculty explains topics clearly with real world examples
+2247,Big Data Analytics,Dr Priya,5,Labs are very useful for understanding concepts
+2248,Database Systems,Dr Anil,3,Teaching is fine but practical sessions could increase
+2249,Cloud Computing,Dr Rohit,1,Assignments are difficult to understand
+2250,Machine Learning,Dr Ravi,5,Faculty explains topics clearly with real world examples
+2251,Software Engineering,Dr Pooja,5,Faculty explains topics clearly with real world examples
+2252,Data Structures,Dr Naresh,3,Examples could be clearer in some topics
+2253,Computer Networks,Dr Varun,5,Labs are very useful for understanding concepts
+2254,Data Structures,Dr Kumar,4,Labs are very useful for understanding concepts
+2255,Computer Networks,Dr Manoj,1,Concepts are difficult to follow
+2256,Big Data Analytics,Dr Kiran,2,Need more practical sessions
+2257,Computer Graphics,Dr Ananya,4,Very interesting course with practical examples
+2258,Operating Systems,Dr Akash,4,Very interesting course with practical examples
+2259,Computer Networks,Dr Varun,3,Teaching is fine but practical sessions could increase
+2260,Big Data Analytics,Dr Kiran,5,Engaging lectures and good course structure
+2261,Software Engineering,Dr Kavya,4,Very interesting course with practical examples
+2262,Deep Learning,Dr Arjun,2,More examples are required for better understanding
+2263,Computer Graphics,Dr Varun,3,Assignments are moderate difficulty
+2264,Deep Learning,Dr Arjun,4,Excellent teaching and clear explanations
+2265,Cyber Security,Dr Nidhi,1,Assignments are difficult to understand
+2266,Data Structures,Dr Kumar,3,Examples could be clearer in some topics
+2267,Artificial Intelligence,Dr Rakesh,5,Engaging lectures and good course structure
+2268,Deep Learning,Dr Tejas,5,Faculty explains topics clearly with real world examples
+2269,Deep Learning,Dr Arjun,2,Need more practical sessions
+2270,Database Systems,Dr Sneha,4,Engaging lectures and good course structure
+2271,Big Data Analytics,Dr Kiran,3,Teaching is fine but practical sessions could increase
+2272,Database Systems,Dr Anil,4,Engaging lectures and good course structure
+2273,Machine Learning,Dr Ravi,3,Examples could be clearer in some topics
+2274,Computer Networks,Dr Reddy,5,Engaging lectures and good course structure
+2275,Software Engineering,Dr Kavya,5,Labs are very useful for understanding concepts
+2276,Software Engineering,Dr Kavya,1,Concepts are difficult to follow
+2277,Software Engineering,Dr Pooja,3,Examples could be clearer in some topics
+2278,Deep Learning,Dr Meena,4,Faculty explains topics clearly with real world examples
+2279,Computer Networks,Dr Varun,2,More examples are required for better understanding
+2280,Cloud Computing,Dr Shalini,4,Very interesting course with practical examples
+2281,Artificial Intelligence,Dr Priya,1,Teaching pace is too fast
+2282,Artificial Intelligence,Dr Rakesh,5,Faculty explains topics clearly with real world examples
+2283,Artificial Intelligence,Dr Priya,3,Teaching is fine but practical sessions could increase
+2284,Data Structures,Dr Naresh,3,Course content is good but labs need improvement
+2285,Cloud Computing,Dr Rohit,3,Examples could be clearer in some topics
+2286,Computer Graphics,Dr Ananya,2,Need more practical sessions
+2287,Machine Learning,Dr Ravi,5,Labs are very useful for understanding concepts
+2288,Database Systems,Dr Sneha,4,Very interesting course with practical examples
+2289,Artificial Intelligence,Dr Priya,1,Need more practical sessions
+2290,Data Structures,Dr Kavya,4,Excellent teaching and clear explanations
+2291,Deep Learning,Dr Tejas,5,Labs are very useful for understanding concepts
+2292,Operating Systems,Dr Naresh,3,Examples could be clearer in some topics
+2293,Cyber Security,Dr Nidhi,4,Excellent teaching and clear explanations
+2294,Operating Systems,Dr Naresh,4,Engaging lectures and good course structure
+2295,Machine Learning,Dr Arjun,4,Faculty explains topics clearly with real world examples
+2296,Software Engineering,Dr Kavya,4,Faculty explains topics clearly with real world examples
+2297,Computer Graphics,Dr Ananya,5,Excellent teaching and clear explanations
+2298,Database Systems,Dr Ramesh,5,Very interesting course with practical examples
+2299,Cloud Computing,Dr Karthik,5,Very interesting course with practical examples
+2300,Machine Learning,Dr Meena,3,Assignments are moderate difficulty
+2301,Big Data Analytics,Dr Lokesh,2,Need more practical sessions
+2302,Deep Learning,Dr Tejas,2,Teaching pace is too fast
+2303,Machine Learning,Dr Arjun,1,Need more practical sessions
+2304,Machine Learning,Dr Ravi,4,Excellent teaching and clear explanations
+2305,Artificial Intelligence,Dr Rakesh,2,Concepts are difficult to follow
+2306,Machine Learning,Dr Meena,2,Teaching pace is too fast
+2307,Database Systems,Dr Anil,2,Need more practical sessions
+2308,Software Engineering,Dr Rahul,1,Concepts are difficult to follow
+2309,Database Systems,Dr Ramesh,1,Teaching pace is too fast
+2310,Computer Networks,Dr Reddy,2,More examples are required for better understanding
+2311,Data Structures,Dr Naresh,3,Teaching is fine but practical sessions could increase
+2312,Data Structures,Dr Kumar,2,Concepts are difficult to follow
+2313,Cyber Security,Dr Nidhi,1,Teaching pace is too fast
+2314,Computer Networks,Dr Manoj,2,Concepts are difficult to follow
+2315,Software Engineering,Dr Pooja,4,Labs are very useful for understanding concepts
+2316,Data Structures,Dr Kumar,2,More examples are required for better understanding
+2317,Computer Networks,Dr Manoj,2,Concepts are difficult to follow
+2318,Big Data Analytics,Dr Priya,5,Excellent teaching and clear explanations
+2319,Cyber Security,Dr Aditya,5,Labs are very useful for understanding concepts
+2320,Database Systems,Dr Anil,1,More examples are required for better understanding
+2321,Software Engineering,Dr Kavya,5,Excellent teaching and clear explanations
+2322,Operating Systems,Dr Akash,2,Assignments are difficult to understand
+2323,Cloud Computing,Dr Rohit,2,More examples are required for better understanding
+2324,Deep Learning,Dr Tejas,3,Course is good but needs more examples
+2325,Operating Systems,Dr Naresh,1,Need more practical sessions
+2326,Big Data Analytics,Dr Priya,4,Excellent teaching and clear explanations
+2327,Cyber Security,Dr Aditya,2,Concepts are difficult to follow
+2328,Computer Graphics,Dr Ananya,3,Course content is good but labs need improvement
+2329,Machine Learning,Dr Ravi,2,Teaching pace is too fast
+2330,Computer Networks,Dr Manoj,1,More examples are required for better understanding
+2331,Deep Learning,Dr Meena,1,Need more practical sessions
+2332,Cloud Computing,Dr Karthik,1,More examples are required for better understanding
+2333,Artificial Intelligence,Dr Priya,1,Teaching pace is too fast
+2334,Database Systems,Dr Sneha,3,Teaching is fine but practical sessions could increase
+2335,Data Structures,Dr Kavya,3,Examples could be clearer in some topics
+2336,Cyber Security,Dr Bhaskar,2,Need more practical sessions
+2337,Artificial Intelligence,Dr Sita,3,Examples could be clearer in some topics
+2338,Operating Systems,Dr Akash,1,Teaching pace is too fast
+2339,Machine Learning,Dr Arjun,3,Assignments are moderate difficulty
+2340,Operating Systems,Dr Naresh,1,Teaching pace is too fast
+2341,Operating Systems,Dr Divya,4,Engaging lectures and good course structure
+2342,Artificial Intelligence,Dr Priya,1,More examples are required for better understanding
+2343,Big Data Analytics,Dr Priya,5,Excellent teaching and clear explanations
+2344,Cyber Security,Dr Nidhi,5,Excellent teaching and clear explanations
+2345,Computer Networks,Dr Manoj,5,Excellent teaching and clear explanations
+2346,Deep Learning,Dr Arjun,4,Faculty explains topics clearly with real world examples
+2347,Cyber Security,Dr Nidhi,2,Concepts are difficult to follow
+2348,Computer Networks,Dr Varun,2,Need more practical sessions
+2349,Artificial Intelligence,Dr Sita,2,Assignments are difficult to understand
+2350,Data Structures,Dr Kumar,3,Course is good but needs more examples
+2351,Artificial Intelligence,Dr Sita,5,Excellent teaching and clear explanations
+2352,Machine Learning,Dr Meena,1,More examples are required for better understanding
+2353,Data Structures,Dr Kavya,1,Need more practical sessions
+2354,Cyber Security,Dr Nidhi,5,Faculty explains topics clearly with real world examples
+2355,Cyber Security,Dr Nidhi,2,More examples are required for better understanding
+2356,Machine Learning,Dr Ravi,1,Need more practical sessions
+2357,Data Structures,Dr Naresh,1,Concepts are difficult to follow
+2358,Cyber Security,Dr Bhaskar,2,More examples are required for better understanding
+2359,Cyber Security,Dr Aditya,4,Labs are very useful for understanding concepts
+2360,Deep Learning,Dr Arjun,2,Need more practical sessions
+2361,Cloud Computing,Dr Rohit,3,Examples could be clearer in some topics
+2362,Big Data Analytics,Dr Lokesh,3,Examples could be clearer in some topics
+2363,Data Structures,Dr Kumar,5,Very interesting course with practical examples
+2364,Computer Graphics,Dr Neha,2,Concepts are difficult to follow
+2365,Operating Systems,Dr Akash,1,Assignments are difficult to understand
+2366,Operating Systems,Dr Divya,3,Assignments are moderate difficulty
+2367,Cyber Security,Dr Aditya,1,Assignments are difficult to understand
+2368,Operating Systems,Dr Divya,1,Concepts are difficult to follow
+2369,Computer Networks,Dr Manoj,4,Faculty explains topics clearly with real world examples
+2370,Computer Networks,Dr Reddy,3,Course content is good but labs need improvement
+2371,Machine Learning,Dr Ravi,2,Assignments are difficult to understand
+2372,Big Data Analytics,Dr Kiran,3,Teaching is fine but practical sessions could increase
+2373,Cyber Security,Dr Bhaskar,3,Examples could be clearer in some topics
+2374,Database Systems,Dr Anil,4,Engaging lectures and good course structure
+2375,Software Engineering,Dr Rahul,1,Concepts are difficult to follow
+2376,Big Data Analytics,Dr Lokesh,4,Engaging lectures and good course structure
+2377,Computer Networks,Dr Reddy,2,More examples are required for better understanding
+2378,Software Engineering,Dr Pooja,4,Very interesting course with practical examples
+2379,Big Data Analytics,Dr Kiran,5,Engaging lectures and good course structure
+2380,Software Engineering,Dr Pooja,5,Very interesting course with practical examples
+2381,Operating Systems,Dr Akash,5,Labs are very useful for understanding concepts
+2382,Big Data Analytics,Dr Kiran,5,Engaging lectures and good course structure
+2383,Operating Systems,Dr Naresh,2,Teaching pace is too fast
+2384,Data Structures,Dr Naresh,4,Labs are very useful for understanding concepts
+2385,Big Data Analytics,Dr Kiran,2,Need more practical sessions
+2386,Computer Networks,Dr Manoj,2,Assignments are difficult to understand
+2387,Cyber Security,Dr Nidhi,5,Labs are very useful for understanding concepts
+2388,Software Engineering,Dr Pooja,3,Teaching is fine but practical sessions could increase
+2389,Computer Networks,Dr Varun,4,Labs are very useful for understanding concepts
+2390,Artificial Intelligence,Dr Rakesh,2,More examples are required for better understanding
+2391,Computer Networks,Dr Manoj,2,Need more practical sessions
+2392,Data Structures,Dr Kumar,5,Excellent teaching and clear explanations
+2393,Software Engineering,Dr Rahul,2,Concepts are difficult to follow
+2394,Machine Learning,Dr Arjun,1,More examples are required for better understanding
+2395,Database Systems,Dr Sneha,5,Very interesting course with practical examples
+2396,Cyber Security,Dr Bhaskar,5,Excellent teaching and clear explanations
+2397,Machine Learning,Dr Arjun,4,Labs are very useful for understanding concepts
+2398,Data Structures,Dr Kumar,2,Concepts are difficult to follow
+2399,Computer Graphics,Dr Neha,1,Need more practical sessions
+2400,Software Engineering,Dr Kavya,1,Assignments are difficult to understand
+2401,Operating Systems,Dr Divya,1,Teaching pace is too fast
+2402,Deep Learning,Dr Arjun,5,Excellent teaching and clear explanations
+2403,Artificial Intelligence,Dr Sita,3,Course is good but needs more examples
+2404,Data Structures,Dr Kumar,2,Assignments are difficult to understand
+2405,Deep Learning,Dr Meena,5,Labs are very useful for understanding concepts
+2406,Data Structures,Dr Kavya,1,Teaching pace is too fast
+2407,Artificial Intelligence,Dr Priya,2,Concepts are difficult to follow
+2408,Operating Systems,Dr Divya,4,Labs are very useful for understanding concepts
+2409,Data Structures,Dr Kumar,4,Very interesting course with practical examples
+2410,Artificial Intelligence,Dr Sita,2,Need more practical sessions
+2411,Database Systems,Dr Sneha,2,Assignments are difficult to understand
+2412,Database Systems,Dr Anil,3,Assignments are moderate difficulty
+2413,Database Systems,Dr Sneha,4,Very interesting course with practical examples
+2414,Data Structures,Dr Kavya,5,Engaging lectures and good course structure
+2415,Database Systems,Dr Sneha,5,Excellent teaching and clear explanations
+2416,Artificial Intelligence,Dr Sita,4,Faculty explains topics clearly with real world examples
+2417,Software Engineering,Dr Rahul,1,Teaching pace is too fast
+2418,Artificial Intelligence,Dr Rakesh,2,Teaching pace is too fast
+2419,Cloud Computing,Dr Shalini,2,Need more practical sessions
+2420,Deep Learning,Dr Tejas,3,Course is good but needs more examples
+2421,Database Systems,Dr Sneha,4,Labs are very useful for understanding concepts
+2422,Cyber Security,Dr Aditya,3,Course content is good but labs need improvement
+2423,Computer Networks,Dr Reddy,4,Excellent teaching and clear explanations
+2424,Machine Learning,Dr Ravi,1,Concepts are difficult to follow
+2425,Cyber Security,Dr Bhaskar,1,More examples are required for better understanding
+2426,Computer Networks,Dr Manoj,5,Excellent teaching and clear explanations
+2427,Artificial Intelligence,Dr Rakesh,5,Very interesting course with practical examples
+2428,Operating Systems,Dr Divya,3,Teaching is fine but practical sessions could increase
+2429,Data Structures,Dr Kavya,1,Concepts are difficult to follow
+2430,Database Systems,Dr Ramesh,3,Examples could be clearer in some topics
+2431,Database Systems,Dr Ramesh,1,Need more practical sessions
+2432,Cyber Security,Dr Bhaskar,3,Examples could be clearer in some topics
+2433,Computer Graphics,Dr Neha,1,More examples are required for better understanding
+2434,Cloud Computing,Dr Shalini,3,Teaching is fine but practical sessions could increase
+2435,Deep Learning,Dr Arjun,3,Examples could be clearer in some topics
+2436,Artificial Intelligence,Dr Priya,1,Assignments are difficult to understand
+2437,Machine Learning,Dr Meena,3,Course is good but needs more examples
+2438,Computer Networks,Dr Manoj,4,Faculty explains topics clearly with real world examples
+2439,Software Engineering,Dr Rahul,1,Teaching pace is too fast
+2440,Artificial Intelligence,Dr Priya,2,More examples are required for better understanding
+2441,Data Structures,Dr Kavya,5,Very interesting course with practical examples
+2442,Artificial Intelligence,Dr Priya,3,Teaching is fine but practical sessions could increase
+2443,Software Engineering,Dr Pooja,1,Concepts are difficult to follow
+2444,Database Systems,Dr Ramesh,1,Concepts are difficult to follow
+2445,Data Structures,Dr Naresh,4,Engaging lectures and good course structure
+2446,Database Systems,Dr Ramesh,1,Concepts are difficult to follow
+2447,Artificial Intelligence,Dr Rakesh,3,Teaching is fine but practical sessions could increase
+2448,Artificial Intelligence,Dr Rakesh,2,More examples are required for better understanding
+2449,Cloud Computing,Dr Karthik,2,More examples are required for better understanding
+2450,Big Data Analytics,Dr Kiran,4,Labs are very useful for understanding concepts
+2451,Machine Learning,Dr Meena,3,Course is good but needs more examples
+2452,Software Engineering,Dr Pooja,1,Need more practical sessions
+2453,Cloud Computing,Dr Shalini,3,Assignments are moderate difficulty
+2454,Deep Learning,Dr Arjun,1,Assignments are difficult to understand
+2455,Cloud Computing,Dr Rohit,1,More examples are required for better understanding
+2456,Cloud Computing,Dr Shalini,1,Concepts are difficult to follow
+2457,Operating Systems,Dr Akash,3,Course is good but needs more examples
+2458,Cloud Computing,Dr Shalini,4,Excellent teaching and clear explanations
+2459,Operating Systems,Dr Akash,3,Assignments are moderate difficulty
+2460,Computer Graphics,Dr Ananya,2,Concepts are difficult to follow
+2461,Big Data Analytics,Dr Priya,4,Very interesting course with practical examples
+2462,Big Data Analytics,Dr Kiran,5,Very interesting course with practical examples
+2463,Big Data Analytics,Dr Lokesh,4,Very interesting course with practical examples
+2464,Artificial Intelligence,Dr Rakesh,4,Labs are very useful for understanding concepts
+2465,Computer Networks,Dr Reddy,2,Concepts are difficult to follow
+2466,Computer Graphics,Dr Ananya,2,Teaching pace is too fast
+2467,Data Structures,Dr Kavya,3,Assignments are moderate difficulty
+2468,Database Systems,Dr Sneha,5,Very interesting course with practical examples
+2469,Big Data Analytics,Dr Lokesh,2,Teaching pace is too fast
+2470,Computer Graphics,Dr Ananya,3,Teaching is fine but practical sessions could increase
+2471,Deep Learning,Dr Arjun,4,Engaging lectures and good course structure
+2472,Data Structures,Dr Kumar,2,Teaching pace is too fast
+2473,Database Systems,Dr Anil,3,Assignments are moderate difficulty
+2474,Big Data Analytics,Dr Lokesh,5,Excellent teaching and clear explanations
+2475,Operating Systems,Dr Naresh,4,Very interesting course with practical examples
+2476,Cloud Computing,Dr Karthik,5,Engaging lectures and good course structure
+2477,Computer Networks,Dr Varun,4,Faculty explains topics clearly with real world examples
+2478,Cloud Computing,Dr Shalini,3,Examples could be clearer in some topics
+2479,Database Systems,Dr Sneha,2,Teaching pace is too fast
+2480,Database Systems,Dr Anil,4,Excellent teaching and clear explanations
+2481,Artificial Intelligence,Dr Sita,5,Engaging lectures and good course structure
+2482,Deep Learning,Dr Tejas,2,Need more practical sessions
+2483,Cloud Computing,Dr Shalini,3,Course is good but needs more examples
+2484,Software Engineering,Dr Kavya,1,Need more practical sessions
+2485,Artificial Intelligence,Dr Sita,5,Faculty explains topics clearly with real world examples
+2486,Cyber Security,Dr Nidhi,3,Examples could be clearer in some topics
+2487,Big Data Analytics,Dr Kiran,5,Faculty explains topics clearly with real world examples
+2488,Computer Networks,Dr Manoj,2,Need more practical sessions
+2489,Cyber Security,Dr Nidhi,3,Assignments are moderate difficulty
+2490,Cloud Computing,Dr Shalini,5,Very interesting course with practical examples
+2491,Big Data Analytics,Dr Lokesh,1,Concepts are difficult to follow
+2492,Cyber Security,Dr Bhaskar,1,Assignments are difficult to understand
+2493,Computer Graphics,Dr Varun,1,Concepts are difficult to follow
+2494,Deep Learning,Dr Arjun,2,Need more practical sessions
+2495,Operating Systems,Dr Naresh,3,Teaching is fine but practical sessions could increase
+2496,Computer Networks,Dr Manoj,3,Assignments are moderate difficulty
+2497,Computer Graphics,Dr Neha,1,Need more practical sessions
+2498,Operating Systems,Dr Divya,3,Examples could be clearer in some topics
+2499,Deep Learning,Dr Meena,4,Labs are very useful for understanding concepts
+2500,Database Systems,Dr Anil,4,Very interesting course with practical examples
+2501,Computer Networks,Dr Manoj,2,Teaching pace is too fast
+2502,Database Systems,Dr Ramesh,4,Excellent teaching and clear explanations
+2503,Operating Systems,Dr Divya,2,Need more practical sessions
+2504,Operating Systems,Dr Akash,1,More examples are required for better understanding
+2505,Data Structures,Dr Kumar,3,Examples could be clearer in some topics
+2506,Computer Networks,Dr Manoj,5,Excellent teaching and clear explanations
+2507,Computer Graphics,Dr Varun,1,Concepts are difficult to follow
+2508,Machine Learning,Dr Meena,1,More examples are required for better understanding
+2509,Deep Learning,Dr Tejas,3,Course is good but needs more examples
+2510,Computer Graphics,Dr Ananya,5,Excellent teaching and clear explanations
+2511,Machine Learning,Dr Ravi,1,Need more practical sessions
+2512,Software Engineering,Dr Pooja,3,Assignments are moderate difficulty
+2513,Deep Learning,Dr Tejas,4,Engaging lectures and good course structure
+2514,Operating Systems,Dr Naresh,4,Labs are very useful for understanding concepts
+2515,Machine Learning,Dr Meena,4,Engaging lectures and good course structure
+2516,Cloud Computing,Dr Rohit,3,Course is good but needs more examples
+2517,Cyber Security,Dr Bhaskar,4,Very interesting course with practical examples
+2518,Data Structures,Dr Naresh,4,Excellent teaching and clear explanations
+2519,Cloud Computing,Dr Rohit,4,Faculty explains topics clearly with real world examples
+2520,Cyber Security,Dr Nidhi,2,Concepts are difficult to follow
+2521,Machine Learning,Dr Ravi,4,Engaging lectures and good course structure
+2522,Data Structures,Dr Kumar,2,Concepts are difficult to follow
+2523,Database Systems,Dr Sneha,3,Course is good but needs more examples
+2524,Operating Systems,Dr Divya,2,Assignments are difficult to understand
+2525,Big Data Analytics,Dr Kiran,5,Labs are very useful for understanding concepts
+2526,Artificial Intelligence,Dr Sita,1,Concepts are difficult to follow
+2527,Deep Learning,Dr Tejas,1,Teaching pace is too fast
+2528,Machine Learning,Dr Ravi,2,Concepts are difficult to follow
+2529,Artificial Intelligence,Dr Sita,4,Faculty explains topics clearly with real world examples
+2530,Operating Systems,Dr Divya,2,Need more practical sessions
+2531,Computer Networks,Dr Manoj,3,Assignments are moderate difficulty
+2532,Cloud Computing,Dr Rohit,1,Assignments are difficult to understand
+2533,Computer Graphics,Dr Ananya,3,Examples could be clearer in some topics
+2534,Database Systems,Dr Ramesh,1,Concepts are difficult to follow
+2535,Computer Networks,Dr Reddy,5,Excellent teaching and clear explanations
+2536,Big Data Analytics,Dr Priya,1,Teaching pace is too fast
+2537,Deep Learning,Dr Meena,2,Assignments are difficult to understand
+2538,Artificial Intelligence,Dr Rakesh,1,Teaching pace is too fast
+2539,Deep Learning,Dr Meena,5,Excellent teaching and clear explanations
+2540,Machine Learning,Dr Arjun,1,Assignments are difficult to understand
+2541,Machine Learning,Dr Arjun,3,Examples could be clearer in some topics
+2542,Database Systems,Dr Anil,1,More examples are required for better understanding
+2543,Database Systems,Dr Ramesh,2,More examples are required for better understanding
+2544,Artificial Intelligence,Dr Priya,5,Excellent teaching and clear explanations
+2545,Machine Learning,Dr Arjun,3,Examples could be clearer in some topics
+2546,Machine Learning,Dr Ravi,4,Very interesting course with practical examples
+2547,Big Data Analytics,Dr Priya,4,Excellent teaching and clear explanations
+2548,Software Engineering,Dr Rahul,5,Excellent teaching and clear explanations
+2549,Cyber Security,Dr Aditya,4,Excellent teaching and clear explanations
+2550,Deep Learning,Dr Meena,2,More examples are required for better understanding
+2551,Cyber Security,Dr Bhaskar,2,Teaching pace is too fast
+2552,Cloud Computing,Dr Shalini,5,Excellent teaching and clear explanations
+2553,Big Data Analytics,Dr Kiran,5,Faculty explains topics clearly with real world examples
+2554,Data Structures,Dr Kavya,4,Very interesting course with practical examples
+2555,Deep Learning,Dr Tejas,2,More examples are required for better understanding
+2556,Machine Learning,Dr Arjun,2,Teaching pace is too fast
+2557,Computer Networks,Dr Varun,3,Assignments are moderate difficulty
+2558,Computer Networks,Dr Manoj,4,Very interesting course with practical examples
+2559,Big Data Analytics,Dr Kiran,4,Engaging lectures and good course structure
+2560,Machine Learning,Dr Arjun,5,Labs are very useful for understanding concepts
+2561,Artificial Intelligence,Dr Rakesh,4,Very interesting course with practical examples
+2562,Deep Learning,Dr Tejas,4,Very interesting course with practical examples
+2563,Deep Learning,Dr Arjun,4,Very interesting course with practical examples
+2564,Data Structures,Dr Kumar,4,Very interesting course with practical examples
+2565,Cloud Computing,Dr Karthik,1,Assignments are difficult to understand
+2566,Data Structures,Dr Kumar,2,Teaching pace is too fast
+2567,Computer Networks,Dr Varun,1,Need more practical sessions
+2568,Cloud Computing,Dr Rohit,5,Engaging lectures and good course structure
+2569,Computer Networks,Dr Reddy,4,Labs are very useful for understanding concepts
+2570,Data Structures,Dr Naresh,4,Engaging lectures and good course structure
+2571,Data Structures,Dr Kumar,4,Faculty explains topics clearly with real world examples
+2572,Big Data Analytics,Dr Lokesh,2,More examples are required for better understanding
+2573,Artificial Intelligence,Dr Priya,1,Assignments are difficult to understand
+2574,Data Structures,Dr Kavya,5,Faculty explains topics clearly with real world examples
+2575,Deep Learning,Dr Arjun,3,Assignments are moderate difficulty
+2576,Database Systems,Dr Anil,4,Faculty explains topics clearly with real world examples
+2577,Computer Graphics,Dr Neha,3,Examples could be clearer in some topics
+2578,Operating Systems,Dr Divya,5,Labs are very useful for understanding concepts
+2579,Artificial Intelligence,Dr Sita,5,Excellent teaching and clear explanations
+2580,Computer Graphics,Dr Varun,2,Need more practical sessions
+2581,Machine Learning,Dr Ravi,3,Assignments are moderate difficulty
+2582,Cloud Computing,Dr Shalini,3,Teaching is fine but practical sessions could increase
+2583,Cloud Computing,Dr Karthik,3,Course content is good but labs need improvement
+2584,Cyber Security,Dr Aditya,5,Labs are very useful for understanding concepts
+2585,Cloud Computing,Dr Karthik,2,Assignments are difficult to understand
+2586,Machine Learning,Dr Arjun,2,Need more practical sessions
+2587,Operating Systems,Dr Divya,3,Examples could be clearer in some topics
+2588,Database Systems,Dr Sneha,5,Labs are very useful for understanding concepts
+2589,Cyber Security,Dr Aditya,4,Faculty explains topics clearly with real world examples
+2590,Cloud Computing,Dr Karthik,3,Teaching is fine but practical sessions could increase
+2591,Deep Learning,Dr Tejas,3,Teaching is fine but practical sessions could increase
+2592,Artificial Intelligence,Dr Rakesh,3,Assignments are moderate difficulty
+2593,Computer Networks,Dr Manoj,1,Assignments are difficult to understand
+2594,Artificial Intelligence,Dr Rakesh,1,More examples are required for better understanding
+2595,Operating Systems,Dr Naresh,3,Examples could be clearer in some topics
+2596,Deep Learning,Dr Arjun,1,More examples are required for better understanding
+2597,Operating Systems,Dr Divya,4,Engaging lectures and good course structure
+2598,Data Structures,Dr Naresh,1,Need more practical sessions
+2599,Operating Systems,Dr Naresh,4,Excellent teaching and clear explanations
+2600,Cloud Computing,Dr Shalini,1,Teaching pace is too fast
+2601,Computer Graphics,Dr Varun,4,Very interesting course with practical examples
+2602,Machine Learning,Dr Meena,3,Teaching is fine but practical sessions could increase
+2603,Data Structures,Dr Kavya,4,Labs are very useful for understanding concepts
+2604,Deep Learning,Dr Arjun,4,Faculty explains topics clearly with real world examples
+2605,Software Engineering,Dr Pooja,3,Course content is good but labs need improvement
+2606,Data Structures,Dr Naresh,2,Assignments are difficult to understand
+2607,Database Systems,Dr Sneha,5,Labs are very useful for understanding concepts
+2608,Machine Learning,Dr Meena,5,Very interesting course with practical examples
+2609,Cloud Computing,Dr Karthik,4,Labs are very useful for understanding concepts
+2610,Computer Networks,Dr Reddy,5,Very interesting course with practical examples
+2611,Database Systems,Dr Anil,2,More examples are required for better understanding
+2612,Big Data Analytics,Dr Priya,1,Concepts are difficult to follow
+2613,Database Systems,Dr Ramesh,5,Very interesting course with practical examples
+2614,Big Data Analytics,Dr Priya,3,Course is good but needs more examples
+2615,Artificial Intelligence,Dr Priya,5,Very interesting course with practical examples
+2616,Software Engineering,Dr Kavya,4,Excellent teaching and clear explanations
+2617,Software Engineering,Dr Kavya,4,Labs are very useful for understanding concepts
+2618,Cyber Security,Dr Bhaskar,3,Assignments are moderate difficulty
+2619,Data Structures,Dr Kumar,3,Examples could be clearer in some topics
+2620,Cyber Security,Dr Aditya,1,More examples are required for better understanding
+2621,Machine Learning,Dr Arjun,5,Excellent teaching and clear explanations
+2622,Operating Systems,Dr Divya,1,More examples are required for better understanding
+2623,Big Data Analytics,Dr Lokesh,3,Course content is good but labs need improvement
+2624,Computer Networks,Dr Reddy,3,Teaching is fine but practical sessions could increase
+2625,Operating Systems,Dr Akash,4,Excellent teaching and clear explanations
+2626,Operating Systems,Dr Divya,2,Need more practical sessions
+2627,Deep Learning,Dr Tejas,2,Assignments are difficult to understand
+2628,Cyber Security,Dr Bhaskar,2,More examples are required for better understanding
+2629,Data Structures,Dr Naresh,5,Labs are very useful for understanding concepts
+2630,Big Data Analytics,Dr Kiran,4,Very interesting course with practical examples
+2631,Deep Learning,Dr Arjun,1,Teaching pace is too fast
+2632,Database Systems,Dr Ramesh,2,Concepts are difficult to follow
+2633,Cloud Computing,Dr Shalini,1,Assignments are difficult to understand
+2634,Cyber Security,Dr Aditya,2,Concepts are difficult to follow
+2635,Machine Learning,Dr Meena,2,Need more practical sessions
+2636,Cyber Security,Dr Bhaskar,3,Teaching is fine but practical sessions could increase
+2637,Data Structures,Dr Kumar,5,Labs are very useful for understanding concepts
+2638,Big Data Analytics,Dr Priya,2,Teaching pace is too fast
+2639,Operating Systems,Dr Naresh,5,Very interesting course with practical examples
+2640,Computer Graphics,Dr Ananya,5,Faculty explains topics clearly with real world examples
+2641,Database Systems,Dr Ramesh,4,Very interesting course with practical examples
+2642,Cloud Computing,Dr Rohit,4,Labs are very useful for understanding concepts
+2643,Big Data Analytics,Dr Kiran,5,Faculty explains topics clearly with real world examples
+2644,Artificial Intelligence,Dr Sita,2,Concepts are difficult to follow
+2645,Software Engineering,Dr Rahul,1,Concepts are difficult to follow
+2646,Operating Systems,Dr Akash,3,Examples could be clearer in some topics
+2647,Cloud Computing,Dr Karthik,4,Faculty explains topics clearly with real world examples
+2648,Artificial Intelligence,Dr Sita,2,Teaching pace is too fast
+2649,Artificial Intelligence,Dr Priya,4,Excellent teaching and clear explanations
+2650,Database Systems,Dr Ramesh,1,Assignments are difficult to understand
+2651,Cyber Security,Dr Bhaskar,4,Excellent teaching and clear explanations
+2652,Database Systems,Dr Anil,5,Labs are very useful for understanding concepts
+2653,Data Structures,Dr Kumar,3,Assignments are moderate difficulty
+2654,Software Engineering,Dr Kavya,4,Faculty explains topics clearly with real world examples
+2655,Machine Learning,Dr Ravi,1,Concepts are difficult to follow
+2656,Big Data Analytics,Dr Priya,5,Engaging lectures and good course structure
+2657,Deep Learning,Dr Meena,3,Course content is good but labs need improvement
+2658,Cyber Security,Dr Nidhi,1,Concepts are difficult to follow
+2659,Machine Learning,Dr Arjun,4,Excellent teaching and clear explanations
+2660,Artificial Intelligence,Dr Sita,4,Very interesting course with practical examples
+2661,Computer Networks,Dr Manoj,1,More examples are required for better understanding
+2662,Computer Networks,Dr Reddy,4,Labs are very useful for understanding concepts
+2663,Computer Networks,Dr Manoj,4,Labs are very useful for understanding concepts
+2664,Cloud Computing,Dr Karthik,4,Very interesting course with practical examples
+2665,Operating Systems,Dr Naresh,1,Concepts are difficult to follow
+2666,Software Engineering,Dr Rahul,3,Examples could be clearer in some topics
+2667,Computer Networks,Dr Reddy,3,Examples could be clearer in some topics
+2668,Machine Learning,Dr Ravi,2,Need more practical sessions
+2669,Data Structures,Dr Kavya,4,Very interesting course with practical examples
+2670,Computer Networks,Dr Manoj,1,Assignments are difficult to understand
+2671,Computer Graphics,Dr Varun,1,Teaching pace is too fast
+2672,Machine Learning,Dr Arjun,2,Concepts are difficult to follow
+2673,Operating Systems,Dr Divya,3,Course is good but needs more examples
+2674,Cloud Computing,Dr Shalini,1,Teaching pace is too fast
+2675,Cloud Computing,Dr Karthik,1,Assignments are difficult to understand
+2676,Computer Networks,Dr Manoj,1,Teaching pace is too fast
+2677,Operating Systems,Dr Akash,4,Faculty explains topics clearly with real world examples
+2678,Cloud Computing,Dr Rohit,2,Concepts are difficult to follow
+2679,Big Data Analytics,Dr Kiran,2,More examples are required for better understanding
+2680,Machine Learning,Dr Meena,5,Very interesting course with practical examples
+2681,Software Engineering,Dr Kavya,3,Assignments are moderate difficulty
+2682,Artificial Intelligence,Dr Rakesh,1,Assignments are difficult to understand
+2683,Data Structures,Dr Kavya,2,More examples are required for better understanding
+2684,Cloud Computing,Dr Shalini,4,Faculty explains topics clearly with real world examples
+2685,Computer Networks,Dr Varun,1,Assignments are difficult to understand
+2686,Big Data Analytics,Dr Priya,4,Labs are very useful for understanding concepts
+2687,Cyber Security,Dr Nidhi,2,Need more practical sessions
+2688,Computer Graphics,Dr Varun,4,Very interesting course with practical examples
+2689,Big Data Analytics,Dr Priya,4,Excellent teaching and clear explanations
+2690,Database Systems,Dr Sneha,1,Teaching pace is too fast
+2691,Software Engineering,Dr Kavya,4,Labs are very useful for understanding concepts
+2692,Computer Graphics,Dr Ananya,4,Engaging lectures and good course structure
+2693,Computer Networks,Dr Manoj,1,Need more practical sessions
+2694,Artificial Intelligence,Dr Rakesh,1,Need more practical sessions
+2695,Computer Graphics,Dr Neha,4,Very interesting course with practical examples
+2696,Software Engineering,Dr Kavya,2,Assignments are difficult to understand
+2697,Cloud Computing,Dr Rohit,2,Need more practical sessions
+2698,Operating Systems,Dr Divya,2,Need more practical sessions
+2699,Computer Networks,Dr Manoj,2,Need more practical sessions
+2700,Cyber Security,Dr Bhaskar,4,Engaging lectures and good course structure
+2701,Data Structures,Dr Kumar,3,Assignments are moderate difficulty
+2702,Database Systems,Dr Sneha,1,Teaching pace is too fast
+2703,Database Systems,Dr Ramesh,4,Engaging lectures and good course structure
+2704,Cyber Security,Dr Aditya,3,Examples could be clearer in some topics
+2705,Software Engineering,Dr Pooja,5,Very interesting course with practical examples
+2706,Artificial Intelligence,Dr Sita,3,Teaching is fine but practical sessions could increase
+2707,Deep Learning,Dr Meena,3,Examples could be clearer in some topics
+2708,Cyber Security,Dr Aditya,3,Examples could be clearer in some topics
+2709,Computer Networks,Dr Manoj,2,Assignments are difficult to understand
+2710,Computer Graphics,Dr Ananya,2,Concepts are difficult to follow
+2711,Operating Systems,Dr Divya,3,Examples could be clearer in some topics
+2712,Artificial Intelligence,Dr Sita,1,Need more practical sessions
+2713,Machine Learning,Dr Ravi,4,Engaging lectures and good course structure
+2714,Cyber Security,Dr Aditya,3,Examples could be clearer in some topics
+2715,Deep Learning,Dr Tejas,5,Labs are very useful for understanding concepts
+2716,Deep Learning,Dr Meena,4,Very interesting course with practical examples
+2717,Machine Learning,Dr Arjun,2,Concepts are difficult to follow
+2718,Artificial Intelligence,Dr Sita,3,Teaching is fine but practical sessions could increase
+2719,Big Data Analytics,Dr Kiran,4,Engaging lectures and good course structure
+2720,Operating Systems,Dr Akash,5,Labs are very useful for understanding concepts
+2721,Software Engineering,Dr Pooja,2,Need more practical sessions
+2722,Database Systems,Dr Ramesh,1,Assignments are difficult to understand
+2723,Deep Learning,Dr Arjun,1,Assignments are difficult to understand
+2724,Software Engineering,Dr Pooja,3,Teaching is fine but practical sessions could increase
+2725,Software Engineering,Dr Rahul,2,Need more practical sessions
+2726,Deep Learning,Dr Meena,4,Engaging lectures and good course structure
+2727,Computer Networks,Dr Reddy,4,Excellent teaching and clear explanations
+2728,Deep Learning,Dr Tejas,4,Very interesting course with practical examples
+2729,Database Systems,Dr Sneha,2,Teaching pace is too fast
+2730,Big Data Analytics,Dr Priya,1,Need more practical sessions
+2731,Operating Systems,Dr Naresh,3,Assignments are moderate difficulty
+2732,Machine Learning,Dr Arjun,3,Teaching is fine but practical sessions could increase
+2733,Cyber Security,Dr Bhaskar,5,Faculty explains topics clearly with real world examples
+2734,Machine Learning,Dr Arjun,1,More examples are required for better understanding
+2735,Database Systems,Dr Ramesh,1,Concepts are difficult to follow
+2736,Data Structures,Dr Naresh,5,Engaging lectures and good course structure
+2737,Computer Networks,Dr Manoj,4,Faculty explains topics clearly with real world examples
+2738,Cyber Security,Dr Aditya,3,Course content is good but labs need improvement
+2739,Big Data Analytics,Dr Kiran,4,Faculty explains topics clearly with real world examples
+2740,Operating Systems,Dr Naresh,5,Faculty explains topics clearly with real world examples
+2741,Deep Learning,Dr Meena,3,Course content is good but labs need improvement
+2742,Software Engineering,Dr Rahul,3,Course is good but needs more examples
+2743,Operating Systems,Dr Akash,1,Need more practical sessions
+2744,Cloud Computing,Dr Shalini,1,More examples are required for better understanding
+2745,Cloud Computing,Dr Shalini,3,Examples could be clearer in some topics
+2746,Computer Networks,Dr Reddy,1,Need more practical sessions
+2747,Database Systems,Dr Sneha,1,Concepts are difficult to follow
+2748,Cloud Computing,Dr Rohit,1,Need more practical sessions
+2749,Big Data Analytics,Dr Kiran,1,Teaching pace is too fast
+2750,Artificial Intelligence,Dr Sita,5,Labs are very useful for understanding concepts
+2751,Computer Graphics,Dr Ananya,3,Teaching is fine but practical sessions could increase
+2752,Data Structures,Dr Kumar,1,Teaching pace is too fast
+2753,Cloud Computing,Dr Rohit,1,More examples are required for better understanding
+2754,Operating Systems,Dr Naresh,3,Course is good but needs more examples
+2755,Deep Learning,Dr Arjun,4,Excellent teaching and clear explanations
+2756,Computer Graphics,Dr Varun,3,Assignments are moderate difficulty
+2757,Data Structures,Dr Kumar,3,Course is good but needs more examples
+2758,Deep Learning,Dr Meena,3,Course is good but needs more examples
+2759,Cloud Computing,Dr Shalini,4,Faculty explains topics clearly with real world examples
+2760,Data Structures,Dr Naresh,5,Excellent teaching and clear explanations
+2761,Cyber Security,Dr Aditya,4,Very interesting course with practical examples
+2762,Computer Graphics,Dr Neha,2,Need more practical sessions
+2763,Database Systems,Dr Anil,5,Labs are very useful for understanding concepts
+2764,Database Systems,Dr Anil,5,Labs are very useful for understanding concepts
+2765,Operating Systems,Dr Naresh,5,Very interesting course with practical examples
+2766,Cloud Computing,Dr Karthik,2,More examples are required for better understanding
+2767,Deep Learning,Dr Tejas,1,Teaching pace is too fast
+2768,Data Structures,Dr Kavya,3,Course content is good but labs need improvement
+2769,Machine Learning,Dr Ravi,3,Examples could be clearer in some topics
+2770,Computer Graphics,Dr Ananya,4,Excellent teaching and clear explanations
+2771,Data Structures,Dr Kavya,3,Examples could be clearer in some topics
+2772,Big Data Analytics,Dr Kiran,2,Teaching pace is too fast
+2773,Computer Networks,Dr Manoj,4,Labs are very useful for understanding concepts
+2774,Machine Learning,Dr Ravi,4,Excellent teaching and clear explanations
+2775,Data Structures,Dr Kavya,3,Examples could be clearer in some topics
+2776,Computer Graphics,Dr Varun,2,Assignments are difficult to understand
+2777,Cyber Security,Dr Aditya,5,Labs are very useful for understanding concepts
+2778,Cloud Computing,Dr Rohit,1,More examples are required for better understanding
+2779,Operating Systems,Dr Akash,2,More examples are required for better understanding
+2780,Computer Graphics,Dr Neha,4,Engaging lectures and good course structure
+2781,Data Structures,Dr Kavya,5,Very interesting course with practical examples
+2782,Software Engineering,Dr Kavya,4,Very interesting course with practical examples
+2783,Machine Learning,Dr Meena,4,Excellent teaching and clear explanations
+2784,Big Data Analytics,Dr Priya,4,Very interesting course with practical examples
+2785,Data Structures,Dr Kavya,5,Very interesting course with practical examples
+2786,Big Data Analytics,Dr Priya,1,More examples are required for better understanding
+2787,Database Systems,Dr Anil,1,Assignments are difficult to understand
+2788,Computer Graphics,Dr Ananya,5,Engaging lectures and good course structure
+2789,Database Systems,Dr Ramesh,5,Faculty explains topics clearly with real world examples
+2790,Cyber Security,Dr Nidhi,2,Concepts are difficult to follow
+2791,Operating Systems,Dr Naresh,5,Excellent teaching and clear explanations
+2792,Software Engineering,Dr Kavya,3,Teaching is fine but practical sessions could increase
+2793,Database Systems,Dr Sneha,5,Labs are very useful for understanding concepts
+2794,Deep Learning,Dr Tejas,4,Very interesting course with practical examples
+2795,Big Data Analytics,Dr Priya,4,Very interesting course with practical examples
+2796,Artificial Intelligence,Dr Priya,3,Course is good but needs more examples
+2797,Artificial Intelligence,Dr Priya,1,More examples are required for better understanding
+2798,Computer Graphics,Dr Ananya,5,Excellent teaching and clear explanations
+2799,Data Structures,Dr Naresh,4,Faculty explains topics clearly with real world examples
+2800,Data Structures,Dr Kumar,3,Course is good but needs more examples
+2801,Cyber Security,Dr Bhaskar,2,Need more practical sessions
+2802,Computer Networks,Dr Varun,2,Need more practical sessions
+2803,Artificial Intelligence,Dr Sita,3,Teaching is fine but practical sessions could increase
+2804,Computer Networks,Dr Manoj,5,Engaging lectures and good course structure
+2805,Big Data Analytics,Dr Lokesh,1,Teaching pace is too fast
+2806,Computer Networks,Dr Manoj,3,Course is good but needs more examples
+2807,Computer Networks,Dr Reddy,5,Faculty explains topics clearly with real world examples
+2808,Cyber Security,Dr Bhaskar,1,Concepts are difficult to follow
+2809,Machine Learning,Dr Arjun,4,Excellent teaching and clear explanations
+2810,Computer Networks,Dr Varun,1,Need more practical sessions
+2811,Operating Systems,Dr Akash,3,Course content is good but labs need improvement
+2812,Computer Networks,Dr Varun,4,Faculty explains topics clearly with real world examples
+2813,Artificial Intelligence,Dr Sita,1,More examples are required for better understanding
+2814,Machine Learning,Dr Arjun,3,Course content is good but labs need improvement
+2815,Database Systems,Dr Anil,4,Faculty explains topics clearly with real world examples
+2816,Data Structures,Dr Kavya,5,Excellent teaching and clear explanations
+2817,Computer Graphics,Dr Ananya,1,Concepts are difficult to follow
+2818,Database Systems,Dr Ramesh,2,Teaching pace is too fast
+2819,Machine Learning,Dr Meena,5,Labs are very useful for understanding concepts
+2820,Cyber Security,Dr Nidhi,2,Concepts are difficult to follow
+2821,Cyber Security,Dr Aditya,2,Concepts are difficult to follow
+2822,Deep Learning,Dr Arjun,2,Teaching pace is too fast
+2823,Data Structures,Dr Kavya,1,More examples are required for better understanding
+2824,Data Structures,Dr Kumar,3,Course is good but needs more examples
+2825,Artificial Intelligence,Dr Sita,5,Labs are very useful for understanding concepts
+2826,Artificial Intelligence,Dr Rakesh,3,Course content is good but labs need improvement
+2827,Artificial Intelligence,Dr Priya,4,Labs are very useful for understanding concepts
+2828,Artificial Intelligence,Dr Priya,3,Assignments are moderate difficulty
+2829,Big Data Analytics,Dr Lokesh,2,More examples are required for better understanding
+2830,Cyber Security,Dr Aditya,1,Assignments are difficult to understand
+2831,Machine Learning,Dr Arjun,3,Course content is good but labs need improvement
+2832,Big Data Analytics,Dr Priya,2,Concepts are difficult to follow
+2833,Big Data Analytics,Dr Priya,2,Concepts are difficult to follow
+2834,Artificial Intelligence,Dr Sita,1,Teaching pace is too fast
+2835,Deep Learning,Dr Meena,1,More examples are required for better understanding
+2836,Software Engineering,Dr Kavya,1,Teaching pace is too fast
+2837,Database Systems,Dr Ramesh,2,Concepts are difficult to follow
+2838,Operating Systems,Dr Akash,5,Faculty explains topics clearly with real world examples
+2839,Operating Systems,Dr Naresh,4,Very interesting course with practical examples
+2840,Computer Graphics,Dr Neha,1,Concepts are difficult to follow
+2841,Computer Graphics,Dr Ananya,4,Very interesting course with practical examples
+2842,Artificial Intelligence,Dr Rakesh,1,Teaching pace is too fast
+2843,Software Engineering,Dr Rahul,1,More examples are required for better understanding
+2844,Machine Learning,Dr Ravi,1,Concepts are difficult to follow
+2845,Operating Systems,Dr Akash,3,Course content is good but labs need improvement
+2846,Cloud Computing,Dr Shalini,3,Assignments are moderate difficulty
+2847,Computer Graphics,Dr Ananya,3,Course content is good but labs need improvement
+2848,Data Structures,Dr Kumar,3,Examples could be clearer in some topics
+2849,Machine Learning,Dr Arjun,4,Excellent teaching and clear explanations
+2850,Cloud Computing,Dr Rohit,4,Very interesting course with practical examples
+2851,Software Engineering,Dr Rahul,1,Need more practical sessions
+2852,Machine Learning,Dr Arjun,4,Very interesting course with practical examples
+2853,Software Engineering,Dr Pooja,1,More examples are required for better understanding
+2854,Machine Learning,Dr Ravi,2,More examples are required for better understanding
+2855,Big Data Analytics,Dr Priya,1,Need more practical sessions
+2856,Big Data Analytics,Dr Kiran,5,Engaging lectures and good course structure
+2857,Software Engineering,Dr Kavya,5,Labs are very useful for understanding concepts
+2858,Deep Learning,Dr Meena,5,Excellent teaching and clear explanations
+2859,Machine Learning,Dr Ravi,4,Very interesting course with practical examples
+2860,Operating Systems,Dr Naresh,4,Very interesting course with practical examples
+2861,Computer Networks,Dr Varun,1,Assignments are difficult to understand
+2862,Big Data Analytics,Dr Priya,5,Engaging lectures and good course structure
+2863,Operating Systems,Dr Akash,4,Faculty explains topics clearly with real world examples
+2864,Deep Learning,Dr Meena,2,Assignments are difficult to understand
+2865,Operating Systems,Dr Naresh,1,More examples are required for better understanding
+2866,Big Data Analytics,Dr Priya,3,Assignments are moderate difficulty
+2867,Operating Systems,Dr Naresh,5,Excellent teaching and clear explanations
+2868,Cyber Security,Dr Nidhi,5,Faculty explains topics clearly with real world examples
+2869,Machine Learning,Dr Arjun,4,Engaging lectures and good course structure
+2870,Data Structures,Dr Naresh,2,More examples are required for better understanding
+2871,Database Systems,Dr Ramesh,2,Assignments are difficult to understand
+2872,Artificial Intelligence,Dr Priya,4,Labs are very useful for understanding concepts
+2873,Artificial Intelligence,Dr Priya,1,More examples are required for better understanding
+2874,Computer Networks,Dr Varun,1,Concepts are difficult to follow
+2875,Deep Learning,Dr Meena,1,Assignments are difficult to understand
+2876,Cloud Computing,Dr Shalini,1,Concepts are difficult to follow
+2877,Machine Learning,Dr Ravi,2,Assignments are difficult to understand
+2878,Cloud Computing,Dr Shalini,4,Excellent teaching and clear explanations
+2879,Deep Learning,Dr Arjun,1,More examples are required for better understanding
+2880,Software Engineering,Dr Kavya,2,Assignments are difficult to understand
+2881,Computer Graphics,Dr Neha,2,Concepts are difficult to follow
+2882,Data Structures,Dr Kavya,3,Course content is good but labs need improvement
+2883,Cyber Security,Dr Bhaskar,5,Engaging lectures and good course structure
+2884,Machine Learning,Dr Meena,4,Very interesting course with practical examples
+2885,Database Systems,Dr Anil,1,Assignments are difficult to understand
+2886,Data Structures,Dr Kumar,1,Assignments are difficult to understand
+2887,Big Data Analytics,Dr Priya,5,Excellent teaching and clear explanations
+2888,Data Structures,Dr Naresh,3,Assignments are moderate difficulty
+2889,Big Data Analytics,Dr Priya,3,Course content is good but labs need improvement
+2890,Cloud Computing,Dr Shalini,1,More examples are required for better understanding
+2891,Data Structures,Dr Kavya,1,Need more practical sessions
+2892,Machine Learning,Dr Ravi,4,Engaging lectures and good course structure
+2893,Database Systems,Dr Anil,5,Engaging lectures and good course structure
+2894,Machine Learning,Dr Meena,2,Assignments are difficult to understand
+2895,Deep Learning,Dr Tejas,4,Very interesting course with practical examples
+2896,Computer Networks,Dr Varun,1,Need more practical sessions
+2897,Cyber Security,Dr Bhaskar,4,Labs are very useful for understanding concepts
+2898,Big Data Analytics,Dr Kiran,4,Very interesting course with practical examples
+2899,Deep Learning,Dr Arjun,4,Labs are very useful for understanding concepts
+2900,Artificial Intelligence,Dr Priya,4,Faculty explains topics clearly with real world examples
+2901,Big Data Analytics,Dr Priya,3,Course content is good but labs need improvement
+2902,Big Data Analytics,Dr Lokesh,1,Teaching pace is too fast
+2903,Computer Networks,Dr Reddy,2,Concepts are difficult to follow
+2904,Deep Learning,Dr Tejas,3,Examples could be clearer in some topics
+2905,Cyber Security,Dr Aditya,4,Very interesting course with practical examples
+2906,Deep Learning,Dr Tejas,3,Course content is good but labs need improvement
+2907,Cloud Computing,Dr Karthik,5,Faculty explains topics clearly with real world examples
+2908,Computer Networks,Dr Varun,5,Labs are very useful for understanding concepts
+2909,Operating Systems,Dr Akash,3,Examples could be clearer in some topics
+2910,Computer Graphics,Dr Varun,5,Excellent teaching and clear explanations
+2911,Operating Systems,Dr Akash,2,Need more practical sessions
+2912,Computer Networks,Dr Varun,2,Need more practical sessions
+2913,Software Engineering,Dr Rahul,1,Need more practical sessions
+2914,Database Systems,Dr Anil,4,Labs are very useful for understanding concepts
+2915,Computer Graphics,Dr Ananya,2,Need more practical sessions
+2916,Machine Learning,Dr Ravi,4,Very interesting course with practical examples
+2917,Deep Learning,Dr Meena,3,Examples could be clearer in some topics
+2918,Machine Learning,Dr Arjun,4,Engaging lectures and good course structure
+2919,Computer Graphics,Dr Ananya,5,Engaging lectures and good course structure
+2920,Machine Learning,Dr Ravi,4,Excellent teaching and clear explanations
+2921,Cyber Security,Dr Nidhi,4,Very interesting course with practical examples
+2922,Artificial Intelligence,Dr Rakesh,5,Very interesting course with practical examples
+2923,Computer Networks,Dr Manoj,3,Assignments are moderate difficulty
+2924,Machine Learning,Dr Arjun,5,Faculty explains topics clearly with real world examples
+2925,Artificial Intelligence,Dr Priya,4,Very interesting course with practical examples
+2926,Deep Learning,Dr Arjun,3,Teaching is fine but practical sessions could increase
+2927,Software Engineering,Dr Pooja,3,Course content is good but labs need improvement
+2928,Data Structures,Dr Kavya,5,Engaging lectures and good course structure
+2929,Machine Learning,Dr Arjun,5,Labs are very useful for understanding concepts
+2930,Artificial Intelligence,Dr Rakesh,3,Teaching is fine but practical sessions could increase
+2931,Machine Learning,Dr Arjun,5,Labs are very useful for understanding concepts
+2932,Data Structures,Dr Naresh,1,Concepts are difficult to follow
+2933,Database Systems,Dr Sneha,2,Need more practical sessions
+2934,Database Systems,Dr Ramesh,2,More examples are required for better understanding
+2935,Data Structures,Dr Naresh,1,Need more practical sessions
+2936,Software Engineering,Dr Rahul,5,Faculty explains topics clearly with real world examples
+2937,Operating Systems,Dr Divya,2,Need more practical sessions
+2938,Machine Learning,Dr Arjun,5,Very interesting course with practical examples
+2939,Big Data Analytics,Dr Priya,3,Assignments are moderate difficulty
+2940,Operating Systems,Dr Divya,3,Course is good but needs more examples
+2941,Software Engineering,Dr Kavya,1,Assignments are difficult to understand
+2942,Software Engineering,Dr Kavya,5,Excellent teaching and clear explanations
+2943,Cloud Computing,Dr Rohit,2,Need more practical sessions
+2944,Deep Learning,Dr Arjun,4,Excellent teaching and clear explanations
+2945,Computer Graphics,Dr Varun,2,Teaching pace is too fast
+2946,Deep Learning,Dr Arjun,3,Course is good but needs more examples
+2947,Computer Networks,Dr Varun,2,Teaching pace is too fast
+2948,Computer Graphics,Dr Neha,1,Teaching pace is too fast
+2949,Artificial Intelligence,Dr Sita,1,Teaching pace is too fast
+2950,Cyber Security,Dr Nidhi,4,Labs are very useful for understanding concepts
+2951,Cloud Computing,Dr Shalini,4,Faculty explains topics clearly with real world examples
+2952,Cloud Computing,Dr Shalini,4,Engaging lectures and good course structure
+2953,Artificial Intelligence,Dr Rakesh,3,Course is good but needs more examples
+2954,Database Systems,Dr Anil,2,Need more practical sessions
+2955,Cyber Security,Dr Nidhi,4,Very interesting course with practical examples
+2956,Computer Networks,Dr Reddy,1,More examples are required for better understanding
+2957,Machine Learning,Dr Ravi,4,Faculty explains topics clearly with real world examples
+2958,Cyber Security,Dr Aditya,2,Concepts are difficult to follow
+2959,Computer Networks,Dr Reddy,5,Excellent teaching and clear explanations
+2960,Deep Learning,Dr Tejas,1,Teaching pace is too fast
+2961,Data Structures,Dr Kavya,3,Assignments are moderate difficulty
+2962,Software Engineering,Dr Pooja,1,Teaching pace is too fast
+2963,Operating Systems,Dr Naresh,5,Engaging lectures and good course structure
+2964,Cloud Computing,Dr Rohit,4,Engaging lectures and good course structure
+2965,Cyber Security,Dr Nidhi,5,Excellent teaching and clear explanations
+2966,Data Structures,Dr Kavya,4,Faculty explains topics clearly with real world examples
+2967,Cloud Computing,Dr Rohit,3,Course is good but needs more examples
+2968,Cyber Security,Dr Nidhi,4,Engaging lectures and good course structure
+2969,Computer Networks,Dr Manoj,5,Faculty explains topics clearly with real world examples
+2970,Computer Networks,Dr Varun,3,Assignments are moderate difficulty
+2971,Operating Systems,Dr Akash,2,More examples are required for better understanding
+2972,Computer Networks,Dr Reddy,3,Teaching is fine but practical sessions could increase
+2973,Software Engineering,Dr Rahul,5,Labs are very useful for understanding concepts
+2974,Operating Systems,Dr Naresh,3,Assignments are moderate difficulty
+2975,Artificial Intelligence,Dr Rakesh,4,Very interesting course with practical examples
+2976,Operating Systems,Dr Divya,3,Teaching is fine but practical sessions could increase
+2977,Deep Learning,Dr Tejas,5,Very interesting course with practical examples
+2978,Computer Graphics,Dr Ananya,3,Course is good but needs more examples
+2979,Artificial Intelligence,Dr Sita,4,Labs are very useful for understanding concepts
+2980,Data Structures,Dr Kumar,2,More examples are required for better understanding
+2981,Cloud Computing,Dr Shalini,3,Teaching is fine but practical sessions could increase
+2982,Database Systems,Dr Sneha,3,Teaching is fine but practical sessions could increase
+2983,Operating Systems,Dr Naresh,2,Assignments are difficult to understand
+2984,Cyber Security,Dr Nidhi,2,Assignments are difficult to understand
+2985,Deep Learning,Dr Arjun,1,Need more practical sessions
+2986,Software Engineering,Dr Rahul,5,Very interesting course with practical examples
+2987,Cyber Security,Dr Aditya,5,Excellent teaching and clear explanations
+2988,Data Structures,Dr Naresh,2,Concepts are difficult to follow
+2989,Cyber Security,Dr Bhaskar,3,Examples could be clearer in some topics
+2990,Software Engineering,Dr Rahul,1,Assignments are difficult to understand
+2991,Software Engineering,Dr Pooja,2,More examples are required for better understanding
+2992,Computer Networks,Dr Manoj,2,More examples are required for better understanding
+2993,Computer Networks,Dr Varun,1,Need more practical sessions
+2994,Operating Systems,Dr Naresh,2,More examples are required for better understanding
+2995,Database Systems,Dr Sneha,5,Labs are very useful for understanding concepts
+2996,Computer Graphics,Dr Ananya,5,Labs are very useful for understanding concepts
+2997,Software Engineering,Dr Kavya,5,Faculty explains topics clearly with real world examples
+2998,Artificial Intelligence,Dr Sita,3,Examples could be clearer in some topics
+2999,Cyber Security,Dr Aditya,4,Very interesting course with practical examples
+3000,Deep Learning,Dr Arjun,1,Need more practical sessions
+3001,Software Engineering,Dr Kavya,1,More examples are required for better understanding
+3002,Artificial Intelligence,Dr Priya,1,Concepts are difficult to follow
+3003,Computer Networks,Dr Manoj,4,Labs are very useful for understanding concepts
+3004,Machine Learning,Dr Meena,4,Excellent teaching and clear explanations
+3005,Cyber Security,Dr Nidhi,3,Examples could be clearer in some topics
+3006,Database Systems,Dr Sneha,3,Examples could be clearer in some topics
+3007,Software Engineering,Dr Rahul,1,Concepts are difficult to follow
+3008,Computer Graphics,Dr Neha,3,Course content is good but labs need improvement
+3009,Computer Graphics,Dr Neha,1,Assignments are difficult to understand
+3010,Data Structures,Dr Naresh,4,Very interesting course with practical examples
+3011,Deep Learning,Dr Meena,1,Teaching pace is too fast
+3012,Database Systems,Dr Sneha,1,Assignments are difficult to understand
+3013,Software Engineering,Dr Rahul,5,Engaging lectures and good course structure
+3014,Software Engineering,Dr Rahul,3,Course is good but needs more examples
+3015,Database Systems,Dr Anil,5,Excellent teaching and clear explanations
+3016,Deep Learning,Dr Meena,2,Teaching pace is too fast
+3017,Cyber Security,Dr Aditya,5,Excellent teaching and clear explanations
+3018,Cloud Computing,Dr Karthik,3,Examples could be clearer in some topics
+3019,Computer Networks,Dr Varun,1,More examples are required for better understanding
+3020,Cyber Security,Dr Aditya,3,Course content is good but labs need improvement
+3021,Artificial Intelligence,Dr Sita,3,Course content is good but labs need improvement
+3022,Computer Graphics,Dr Neha,2,Assignments are difficult to understand
+3023,Software Engineering,Dr Pooja,5,Excellent teaching and clear explanations
+3024,Artificial Intelligence,Dr Sita,3,Course content is good but labs need improvement
+3025,Computer Graphics,Dr Neha,3,Course content is good but labs need improvement
+3026,Computer Networks,Dr Reddy,3,Assignments are moderate difficulty
+3027,Computer Graphics,Dr Varun,1,More examples are required for better understanding
+3028,Database Systems,Dr Ramesh,3,Course is good but needs more examples
+3029,Deep Learning,Dr Arjun,5,Engaging lectures and good course structure
+3030,Deep Learning,Dr Arjun,5,Excellent teaching and clear explanations
+3031,Big Data Analytics,Dr Priya,3,Course is good but needs more examples
+3032,Database Systems,Dr Anil,5,Excellent teaching and clear explanations
+3033,Database Systems,Dr Anil,3,Course is good but needs more examples
+3034,Cyber Security,Dr Aditya,3,Course content is good but labs need improvement
+3035,Artificial Intelligence,Dr Priya,3,Teaching is fine but practical sessions could increase
+3036,Artificial Intelligence,Dr Priya,1,Need more practical sessions
+3037,Deep Learning,Dr Meena,4,Faculty explains topics clearly with real world examples
+3038,Cloud Computing,Dr Shalini,3,Course is good but needs more examples
+3039,Computer Graphics,Dr Ananya,4,Excellent teaching and clear explanations
+3040,Computer Networks,Dr Manoj,5,Excellent teaching and clear explanations
+3041,Data Structures,Dr Naresh,4,Excellent teaching and clear explanations
+3042,Database Systems,Dr Anil,3,Examples could be clearer in some topics
+3043,Operating Systems,Dr Akash,5,Engaging lectures and good course structure
+3044,Machine Learning,Dr Meena,2,Concepts are difficult to follow
+3045,Machine Learning,Dr Arjun,4,Faculty explains topics clearly with real world examples
+3046,Cyber Security,Dr Bhaskar,3,Assignments are moderate difficulty
+3047,Artificial Intelligence,Dr Priya,4,Faculty explains topics clearly with real world examples
+3048,Deep Learning,Dr Meena,2,More examples are required for better understanding
+3049,Machine Learning,Dr Meena,4,Faculty explains topics clearly with real world examples
+3050,Operating Systems,Dr Naresh,5,Excellent teaching and clear explanations
+3051,Artificial Intelligence,Dr Sita,5,Faculty explains topics clearly with real world examples
+3052,Big Data Analytics,Dr Priya,3,Course is good but needs more examples
+3053,Deep Learning,Dr Meena,4,Faculty explains topics clearly with real world examples
+3054,Big Data Analytics,Dr Lokesh,1,More examples are required for better understanding
+3055,Cyber Security,Dr Aditya,3,Course is good but needs more examples
+3056,Machine Learning,Dr Ravi,4,Labs are very useful for understanding concepts
+3057,Deep Learning,Dr Tejas,1,Need more practical sessions
+3058,Big Data Analytics,Dr Kiran,1,Concepts are difficult to follow
+3059,Data Structures,Dr Kumar,1,Assignments are difficult to understand
+3060,Deep Learning,Dr Tejas,3,Teaching is fine but practical sessions could increase
+3061,Cyber Security,Dr Nidhi,3,Examples could be clearer in some topics
+3062,Computer Networks,Dr Reddy,2,Concepts are difficult to follow
+3063,Cyber Security,Dr Aditya,4,Very interesting course with practical examples
+3064,Computer Graphics,Dr Ananya,2,Assignments are difficult to understand
+3065,Operating Systems,Dr Naresh,1,Concepts are difficult to follow
+3066,Computer Graphics,Dr Varun,1,Teaching pace is too fast
+3067,Big Data Analytics,Dr Lokesh,1,Teaching pace is too fast
+3068,Cloud Computing,Dr Rohit,3,Course is good but needs more examples
+3069,Deep Learning,Dr Arjun,5,Very interesting course with practical examples
+3070,Deep Learning,Dr Tejas,4,Faculty explains topics clearly with real world examples
+3071,Operating Systems,Dr Akash,3,Course is good but needs more examples
+3072,Software Engineering,Dr Rahul,1,Concepts are difficult to follow
+3073,Big Data Analytics,Dr Priya,2,Need more practical sessions
+3074,Computer Networks,Dr Manoj,5,Faculty explains topics clearly with real world examples
+3075,Artificial Intelligence,Dr Sita,5,Labs are very useful for understanding concepts
+3076,Database Systems,Dr Ramesh,3,Examples could be clearer in some topics
+3077,Data Structures,Dr Kavya,4,Excellent teaching and clear explanations
+3078,Cloud Computing,Dr Shalini,2,Need more practical sessions
+3079,Computer Graphics,Dr Ananya,1,Need more practical sessions
+3080,Big Data Analytics,Dr Lokesh,3,Examples could be clearer in some topics
+3081,Database Systems,Dr Ramesh,3,Course is good but needs more examples
+3082,Deep Learning,Dr Meena,4,Faculty explains topics clearly with real world examples
+3083,Big Data Analytics,Dr Lokesh,3,Teaching is fine but practical sessions could increase
+3084,Computer Networks,Dr Varun,5,Very interesting course with practical examples
+3085,Software Engineering,Dr Rahul,1,Assignments are difficult to understand
+3086,Big Data Analytics,Dr Kiran,1,Teaching pace is too fast
+3087,Software Engineering,Dr Pooja,3,Course content is good but labs need improvement
+3088,Cyber Security,Dr Bhaskar,4,Engaging lectures and good course structure
+3089,Cyber Security,Dr Aditya,4,Engaging lectures and good course structure
+3090,Operating Systems,Dr Akash,5,Faculty explains topics clearly with real world examples
+3091,Computer Graphics,Dr Varun,5,Faculty explains topics clearly with real world examples
+3092,Operating Systems,Dr Akash,1,Assignments are difficult to understand
+3093,Cloud Computing,Dr Shalini,3,Examples could be clearer in some topics
+3094,Computer Graphics,Dr Varun,1,More examples are required for better understanding
+3095,Machine Learning,Dr Ravi,5,Engaging lectures and good course structure
+3096,Machine Learning,Dr Meena,4,Faculty explains topics clearly with real world examples
+3097,Cyber Security,Dr Bhaskar,2,Need more practical sessions
+3098,Software Engineering,Dr Pooja,5,Very interesting course with practical examples
+3099,Computer Networks,Dr Varun,5,Excellent teaching and clear explanations
+3100,Computer Networks,Dr Manoj,5,Labs are very useful for understanding concepts
+3101,Computer Graphics,Dr Neha,1,Need more practical sessions
+3102,Deep Learning,Dr Meena,2,Teaching pace is too fast
+3103,Operating Systems,Dr Akash,3,Assignments are moderate difficulty
+3104,Data Structures,Dr Naresh,5,Labs are very useful for understanding concepts
+3105,Cyber Security,Dr Bhaskar,5,Labs are very useful for understanding concepts
+3106,Computer Networks,Dr Varun,2,Concepts are difficult to follow
+3107,Data Structures,Dr Naresh,5,Faculty explains topics clearly with real world examples
+3108,Cloud Computing,Dr Shalini,1,Concepts are difficult to follow
+3109,Deep Learning,Dr Tejas,5,Engaging lectures and good course structure
+3110,Artificial Intelligence,Dr Rakesh,1,Teaching pace is too fast
+3111,Cloud Computing,Dr Rohit,3,Course content is good but labs need improvement
+3112,Computer Networks,Dr Manoj,5,Labs are very useful for understanding concepts
+3113,Software Engineering,Dr Kavya,4,Faculty explains topics clearly with real world examples
+3114,Cyber Security,Dr Aditya,5,Excellent teaching and clear explanations
+3115,Software Engineering,Dr Rahul,3,Assignments are moderate difficulty
+3116,Software Engineering,Dr Rahul,5,Engaging lectures and good course structure
+3117,Cloud Computing,Dr Shalini,5,Labs are very useful for understanding concepts
+3118,Cyber Security,Dr Nidhi,3,Course content is good but labs need improvement
+3119,Computer Networks,Dr Varun,2,Need more practical sessions
+3120,Cyber Security,Dr Bhaskar,2,Assignments are difficult to understand
+3121,Cloud Computing,Dr Shalini,4,Excellent teaching and clear explanations
+3122,Machine Learning,Dr Meena,4,Engaging lectures and good course structure
+3123,Big Data Analytics,Dr Priya,2,More examples are required for better understanding
+3124,Software Engineering,Dr Pooja,3,Teaching is fine but practical sessions could increase
+3125,Cloud Computing,Dr Karthik,1,Teaching pace is too fast
+3126,Artificial Intelligence,Dr Priya,1,Concepts are difficult to follow
+3127,Machine Learning,Dr Arjun,3,Course content is good but labs need improvement
+3128,Cloud Computing,Dr Karthik,4,Faculty explains topics clearly with real world examples
+3129,Computer Graphics,Dr Neha,2,Concepts are difficult to follow
+3130,Deep Learning,Dr Meena,2,More examples are required for better understanding
+3131,Artificial Intelligence,Dr Sita,1,More examples are required for better understanding
+3132,Computer Networks,Dr Varun,1,Concepts are difficult to follow
+3133,Software Engineering,Dr Rahul,2,Teaching pace is too fast
+3134,Data Structures,Dr Naresh,2,Teaching pace is too fast
+3135,Database Systems,Dr Ramesh,4,Faculty explains topics clearly with real world examples
+3136,Computer Graphics,Dr Varun,2,Need more practical sessions
+3137,Software Engineering,Dr Pooja,1,More examples are required for better understanding
+3138,Data Structures,Dr Naresh,1,Assignments are difficult to understand
+3139,Database Systems,Dr Anil,3,Examples could be clearer in some topics
+3140,Computer Networks,Dr Manoj,5,Faculty explains topics clearly with real world examples
+3141,Computer Networks,Dr Varun,3,Course content is good but labs need improvement
+3142,Operating Systems,Dr Akash,5,Very interesting course with practical examples
+3143,Cloud Computing,Dr Karthik,4,Very interesting course with practical examples
+3144,Big Data Analytics,Dr Priya,2,More examples are required for better understanding
+3145,Software Engineering,Dr Pooja,5,Labs are very useful for understanding concepts
+3146,Operating Systems,Dr Akash,5,Labs are very useful for understanding concepts
+3147,Artificial Intelligence,Dr Sita,4,Engaging lectures and good course structure
+3148,Computer Networks,Dr Varun,3,Teaching is fine but practical sessions could increase
+3149,Artificial Intelligence,Dr Priya,4,Very interesting course with practical examples
+3150,Operating Systems,Dr Naresh,4,Faculty explains topics clearly with real world examples
+3151,Cloud Computing,Dr Rohit,1,More examples are required for better understanding
+3152,Computer Graphics,Dr Varun,3,Teaching is fine but practical sessions could increase
+3153,Operating Systems,Dr Naresh,3,Teaching is fine but practical sessions could increase
+3154,Cloud Computing,Dr Karthik,3,Examples could be clearer in some topics
+3155,Deep Learning,Dr Meena,2,Assignments are difficult to understand
+3156,Database Systems,Dr Anil,4,Labs are very useful for understanding concepts
+3157,Big Data Analytics,Dr Kiran,3,Teaching is fine but practical sessions could increase
+3158,Cyber Security,Dr Aditya,2,Assignments are difficult to understand
+3159,Data Structures,Dr Kumar,2,More examples are required for better understanding
+3160,Deep Learning,Dr Tejas,3,Examples could be clearer in some topics
+3161,Computer Graphics,Dr Ananya,3,Course is good but needs more examples
+3162,Artificial Intelligence,Dr Priya,5,Engaging lectures and good course structure
+3163,Cloud Computing,Dr Karthik,1,Need more practical sessions
+3164,Cyber Security,Dr Aditya,5,Faculty explains topics clearly with real world examples
+3165,Database Systems,Dr Sneha,2,Teaching pace is too fast
+3166,Machine Learning,Dr Arjun,4,Engaging lectures and good course structure
+3167,Computer Networks,Dr Varun,1,More examples are required for better understanding
+3168,Data Structures,Dr Kumar,5,Very interesting course with practical examples
+3169,Big Data Analytics,Dr Lokesh,4,Excellent teaching and clear explanations
+3170,Operating Systems,Dr Naresh,4,Faculty explains topics clearly with real world examples
+3171,Computer Networks,Dr Manoj,5,Labs are very useful for understanding concepts
+3172,Cloud Computing,Dr Shalini,3,Examples could be clearer in some topics
+3173,Operating Systems,Dr Naresh,5,Labs are very useful for understanding concepts
+3174,Cloud Computing,Dr Karthik,2,Assignments are difficult to understand
+3175,Computer Graphics,Dr Ananya,1,More examples are required for better understanding
+3176,Cyber Security,Dr Bhaskar,2,Teaching pace is too fast
+3177,Database Systems,Dr Anil,5,Excellent teaching and clear explanations
+3178,Operating Systems,Dr Divya,4,Excellent teaching and clear explanations
+3179,Database Systems,Dr Ramesh,4,Labs are very useful for understanding concepts
+3180,Operating Systems,Dr Naresh,5,Excellent teaching and clear explanations
+3181,Big Data Analytics,Dr Priya,5,Engaging lectures and good course structure
+3182,Operating Systems,Dr Naresh,4,Engaging lectures and good course structure
+3183,Computer Networks,Dr Manoj,1,Concepts are difficult to follow
+3184,Big Data Analytics,Dr Priya,1,Assignments are difficult to understand
+3185,Database Systems,Dr Sneha,2,Assignments are difficult to understand
+3186,Data Structures,Dr Kavya,1,Assignments are difficult to understand
+3187,Deep Learning,Dr Arjun,3,Assignments are moderate difficulty
+3188,Data Structures,Dr Kumar,5,Excellent teaching and clear explanations
+3189,Computer Networks,Dr Varun,2,Concepts are difficult to follow
+3190,Cyber Security,Dr Bhaskar,5,Excellent teaching and clear explanations
+3191,Deep Learning,Dr Tejas,4,Very interesting course with practical examples
+3192,Data Structures,Dr Kumar,2,Teaching pace is too fast
+3193,Computer Networks,Dr Reddy,2,Assignments are difficult to understand
+3194,Software Engineering,Dr Pooja,3,Course is good but needs more examples
+3195,Operating Systems,Dr Divya,4,Excellent teaching and clear explanations
+3196,Data Structures,Dr Kumar,5,Labs are very useful for understanding concepts
+3197,Machine Learning,Dr Ravi,5,Engaging lectures and good course structure
+3198,Operating Systems,Dr Naresh,3,Teaching is fine but practical sessions could increase
+3199,Cloud Computing,Dr Rohit,2,Need more practical sessions
+3200,Artificial Intelligence,Dr Sita,3,Assignments are moderate difficulty
