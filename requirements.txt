@@ -1,0 +1,10 @@
+streamlit
+pandas
+matplotlib
+langchain
+langchain-community
+langchain-core
+langchain-groq
+sentence-transformers
+faiss-cpu
+pypdf
